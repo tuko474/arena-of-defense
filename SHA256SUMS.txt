@@ -1,2 +1,2 @@
-061eef0ad4a3eb75119f98c8d4cf3c2af97ace6df5e78f43ef097cafc5338d3d  Arena-of-Defense-Preview.apk
-e1d9f04a0b2f77977632c759f26dd47671210a126abb9e2cf0451cfad642f5bf  Arena-of-Defense-Preview.html
+a19aed0bb111999f14a503b45a9436332eb1f2621a1007c85c8a749a09af5488  Arena-of-Defense-0.3.0.apk
+4ddd5b962fda420dd4cc376820f9f071d474e2cd595e3c5a3e3eebafaddcbab2  Arena-of-Defense-0.3.0.html
