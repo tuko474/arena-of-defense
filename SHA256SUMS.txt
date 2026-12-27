@@ -1,3 +1,5 @@
+4b05683cc4c1b1d39d1a142c25c8e8da7a55c3e4b124b63bd7225c79f1e18ddf  Arena-of-Defense-0.19.0.apk
+284f3d1a75c7111a34e7f25ab1ed4d5d1af6adaedb584d7b58389bb388a2bf70  download-android-019.png
 94836ce0111cf6145822d9d3d9b6ed1743a90ceb16083fd23e92b9a8a17127e9  Arena-of-Defense-0.18.0.apk
 17791987346e5357e3ef04b018df7d6331adefe6d926dd1f1205f890fca35bb3  Arena-of-Defense-0.4.0.apk
 17149eed8f73d5e96ac8d11fc62343319ab5e6c7f5fd66b3f7a2a05141de07ff  Arena-of-Defense-0.4.0.html
